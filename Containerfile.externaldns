@@ -24,7 +24,7 @@ RUN git config --global --add safe.directory /workspace
 # Build with FIPS compliance
 RUN make build.fips
 
-FROM registry.access.redhat.com/ubi8/ubi-minimal:latest@sha256:2dd729fc3c3dcc6645536ea6fe06c89b9d7f224f1fcdb75eac95facb75ace30d
+FROM registry.access.redhat.com/ubi8/ubi-minimal:latest@sha256:263ab508c5594a67e7d001a4d0aaf70c0d5fea076616d2d8fb42520e984ef174
 ARG FULL_COMMIT
 LABEL maintainer="Red Hat, Inc."
 LABEL com.redhat.component="external-dns-container"
